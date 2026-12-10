@@ -1,0 +1,77 @@
+<!doctype html>
+<html lang="en">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Don’t be like Jack. — Beta Labs</title>
+    <link rel="stylesheet" href="beta-labs-tokens.css">
+    <style>
+        * { box-sizing: border-box; }
+        body { margin: 0; background: var(--room-stage); }
+        h1, p, figure { margin: 0; }
+        .ad {
+            --margin: 5.1852cqw;
+            --gutter: 1.4815cqw;
+            container-type: inline-size;
+            width: min(100%, 1080px);
+            margin-inline: auto;
+            background: var(--room-stage);
+            color: var(--room-paper);
+            font-family: var(--sans);
+        }
+        .headline, .signature {
+            display: grid;
+            grid-template-columns: repeat(var(--grid-columns), minmax(0, 1fr));
+            gap: var(--gutter);
+            padding-inline: var(--margin);
+            align-items: center;
+        }
+        .headline { height: 32.5cqw; align-items: end; padding-block: 3cqw; }
+        h1 {
+            grid-column: 1 / span 8;
+            color: var(--room-light);
+            font: 700 13.6cqw/.9 var(--sans);
+            letter-spacing: var(--room-display-tracking);
+        }
+        .premise { grid-column: 9 / -1; margin-bottom: .8cqw; font: 500 2.85cqw/1.12 var(--sans); }
+        .still { position: relative; aspect-ratio: 3 / 2; }
+        .still img { display: block; width: 100%; height: 100%; object-fit: cover; }
+        .card-mark { position: absolute; inset: 51.6% auto auto 45.4%; width: 13.5%; height: 15%; color: var(--room-light); }
+        .card-mark::before, .card-mark::after {
+            position: absolute;
+            width: 2cqw;
+            aspect-ratio: 1;
+            border: solid currentColor;
+            content: '';
+        }
+        .card-mark::before { inset: 0 auto auto 0; border-width: .25cqw 0 0 .25cqw; }
+        .card-mark::after { inset: auto 0 0 auto; border-width: 0 .25cqw .25cqw 0; }
+        .signature { height: 25.8333cqw; background: var(--room-paper); color: var(--room-stage); }
+        .promise { grid-column: 1 / span 8; }
+        .promise-title { font: 700 6.6cqw/1 var(--sans); letter-spacing: var(--room-display-tracking); }
+        .promise-detail { margin-top: 1cqw; font: 400 2.85cqw/1.2 var(--sans); }
+        .wordmark { grid-column: 9 / -1; justify-self: end; width: 100%; max-width: 23.2cqw; }
+        .wordmark img { display: block; width: 100%; height: auto; }
+        a:focus-visible { outline: 2px solid var(--room-priority); outline-offset: 4px; }
+    </style>
+</head>
+<body>
+    <main class="ad" aria-labelledby="jack-headline">
+        <header class="headline">
+            <h1 id="jack-headline">Don’t be<br>like Jack.</h1>
+            <p class="premise">500 business cards.<br>No idea who to meet.</p>
+        </header>
+        <figure class="still">
+            <img src="images/beta-labs-jack.png" alt="Jack holds a tall stack of business cards while two attendees talk in a cobalt-blue booth behind him." width="1536" height="1024">
+            <span class="card-mark" aria-hidden="true"></span>
+        </figure>
+        <footer class="signature">
+            <div class="promise">
+                <p class="promise-title">Know the room.</p>
+                <p class="promise-detail">Find out who to meet before the event.</p>
+            </div>
+            <a class="wordmark" href="../../beta-labs-brand.html"><img src="images/beta-labs-logo-neue-montreal.png" alt="Explore Beta Labs" width="1374" height="209"></a>
+        </footer>
+    </main>
+</body>
+</html>

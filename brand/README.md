@@ -12,6 +12,7 @@ Cette mémoire alimente le designer et le copywriter. **État au 13 octobre 2026
 | [État d’acquisition](evidence/site-access.json) | Tentative de lecture et raisons du blocage |
 | [DESIGN.md v2](DESIGN.md) | Contrat visuel de la proposition |
 | [Brand guide](guide/README.md) | PDF/HTML, logos, patterns, schémas et formats sociaux |
+| [Exploration éditoriale Neue Montreal](prototypes/brand-experiment-neue-montreal/README.md) | Landing interactive, système de design, recherche HorizonX et campagne Jack |
 
 Les agents lisent aussi le [registre de claims](../data/registers/claims.csv). Une page web observée prouverait qu’une phrase est publiée ; elle ne suffirait pas à démontrer son résultat commercial.
 

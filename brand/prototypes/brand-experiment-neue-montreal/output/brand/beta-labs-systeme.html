@@ -1,0 +1,284 @@
+<!doctype html>
+<html lang="fr-CA">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="description" content="La direction artistique Beta Labs, la revue du prototype et douze études de composition.">
+    <title>Beta Labs — Système de design</title>
+    <link rel="stylesheet" href="beta-labs-tokens.css">
+    <link rel="stylesheet" href="beta-labs-systeme.css">
+    <script src="beta-labs-systeme.js" defer></script>
+</head>
+<body>
+    <a class="skip" href="#compositions">Aller aux compositions</a>
+    <header class="shell topbar">
+        <a href="../../beta-labs-brand.html" aria-label="Beta Labs, voir le prototype"><img src="images/beta-labs-logo-neue-montreal.png" width="1374" height="209" alt="Beta Labs"></a>
+        <nav aria-label="Sur cette planche"><a href="#revue">Avant / après</a><a href="#compositions">Compositions</a><a href="#recherche">Recherche</a></nav>
+    </header>
+    <main class="shell">
+        <div id="planche">
+            <section class="intro" aria-labelledby="page-title">
+                <h1 id="page-title">Lire<br>la salle.</h1>
+                <div class="intro-aside">
+                    <p>La campagne donne envie d’entrer dans la salle. Le produit aide à choisir avec qui parler et par quoi commencer.</p>
+                    <div class="palette" aria-label="Palette Beta Labs">
+                        <span class="swatch paper" title="Ivoire · #F6F1E8 · Lecture">Ivoire</span>
+                        <span class="swatch stage" title="Noyer · #302018 · Mise en scène">Noyer</span>
+                        <span class="swatch map" title="Cobalt · #243B8C · Cartographie">Cobalt</span>
+                        <span class="swatch priority" title="Bourgogne · #681D37 · Priorité">Bourgogne</span>
+                        <span class="swatch light" title="Jaune · #F1C85B · Focalisation">Jaune</span>
+                    </div>
+                </div>
+            </section>
+
+            <section class="revision" id="revue" aria-labelledby="revision-title">
+                <div class="revision-header">
+                    <div><h2 id="revision-title">La shortlist, dès l’entrée.</h2><p>Même scénario, deux mises en page. Dans la version affinée, l’action et son résultat se lisent dans le même cadre.</p></div>
+                    <a href="../../beta-labs-brand.html#shortlist">Essayer le prototype <span aria-hidden="true">↗</span></a>
+                </div>
+                <div class="comparison">
+                    <figure>
+                        <a href="beta-labs-apercu-produit-avant.png" aria-label="Agrandir le prototype avant la révision"><img src="beta-labs-apercu-produit-avant.png" alt="Premier écran précédent, avec une shortlist statique dans un panneau gris et une action qui mène plus bas dans la page." width="1440" height="730"></a>
+                        <figcaption><b>Avant</b><span>La fiche décrit le résultat. Il faut descendre pour changer de rôle.</span></figcaption>
+                    </figure>
+                    <figure>
+                        <a href="beta-labs-apercu-produit.png" aria-label="Agrandir le prototype révisé"><img src="beta-labs-apercu-produit.png" alt="Premier écran révisé, avec le choix du rôle, la carte cobalt et la fiche de préparation visibles ensemble." width="1440" height="730"></a>
+                        <figcaption><b>Après</b><span>Un changement de rôle met à jour les carrés, le total, le contact et sa question.</span></figcaption>
+                    </figure>
+                </div>
+            </section>
+
+            <section class="series" id="compositions" aria-labelledby="couleurs">
+                <div class="series-header">
+                    <div><h2 id="couleurs">A. Le rôle de la couleur</h2><p>Même titre, même composition, trois gammes.</p></div>
+                    <button type="button" id="toggle-grid" aria-pressed="false"><span class="grid-icon" aria-hidden="true"></span> Afficher la grille</button>
+                </div>
+                <div class="frames">
+                    <figure>
+                        <div class="frame tone-paper campaign-frame" lang="en">
+                            <span class="frame-kicker">People intelligence for events</span>
+                            <div class="tile-map map-room" data-motif="room" aria-hidden="true"></div>
+                            <p class="frame-headline">Know<br>the room.</p>
+                            <div class="frame-guides" aria-hidden="true"></div>
+                        </div>
+                        <figcaption><strong>A1</strong><span><b>Ivoire + bourgogne</b><small>Lisible et calme. Bon pour le produit ou un guide.</small></span></figcaption>
+                    </figure>
+                    <figure>
+                        <div class="frame tone-stage campaign-frame" lang="en">
+                            <span class="frame-kicker">People intelligence for events</span>
+                            <div class="tile-map map-room" data-motif="room" aria-hidden="true"></div>
+                            <p class="frame-headline">Know<br>the room.</p>
+                            <div class="frame-guides" aria-hidden="true"></div>
+                        </div>
+                        <figcaption><strong>A2</strong><span><b>Noyer + jaune</b><small>Le registre de campagne. Il prolonge la lumière du décor.</small></span></figcaption>
+                    </figure>
+                    <figure>
+                        <div class="frame tone-map campaign-frame" lang="en">
+                            <span class="frame-kicker">People intelligence for events</span>
+                            <div class="tile-map map-room" data-motif="room" aria-hidden="true"></div>
+                            <p class="frame-headline">Know<br>the room.</p>
+                            <div class="frame-guides" aria-hidden="true"></div>
+                        </div>
+                        <figcaption><strong>A3</strong><span><b>Cobalt + ivoire</b><small>Le plus technique. Sa densité fonctionne en aplat court.</small></span></figcaption>
+                    </figure>
+                </div>
+            </section>
+
+            <section class="series" aria-labelledby="redaction">
+                <div class="series-header"><div><h2 id="redaction">B. Ce que promet le titre</h2><p>Même gabarit, même taille, trois angles d’écriture.</p></div></div>
+                <div class="frames">
+                    <figure>
+                        <div class="frame tone-paper copy-frame" lang="en">
+                            <div class="tile-map map-path" data-motif="path" aria-hidden="true"></div>
+                            <p class="frame-headline">Who should<br>you meet?</p>
+                            <p class="frame-description">See who’s coming and why a conversation would be worth your time.</p>
+                            <div class="frame-guides" aria-hidden="true"></div>
+                        </div>
+                        <figcaption><strong>B1</strong><span><b>La décision</b><small>La promesse la plus claire à froid. Le sous-texte donne le contexte.</small></span></figcaption>
+                    </figure>
+                    <figure>
+                        <div class="frame tone-paper copy-frame" lang="en">
+                            <div class="tile-map map-path" data-motif="path" aria-hidden="true"></div>
+                            <p class="frame-headline">A list of names.<br>Now what?</p>
+                            <p class="frame-description">Find the people you have a reason to meet, before the event.</p>
+                            <div class="frame-guides" aria-hidden="true"></div>
+                        </div>
+                        <figcaption><strong>B2</strong><span><b>Le constat</b><small>Plus mordant. À garder pour une accroche avec une liste en contexte.</small></span></figcaption>
+                    </figure>
+                    <figure>
+                        <div class="frame tone-paper copy-frame">
+                            <div class="tile-map map-path" data-motif="path" aria-hidden="true"></div>
+                            <p class="frame-headline">Sachez qui<br>rencontrer.</p>
+                            <p class="frame-description">Avant l’événement, repérez les personnes avec qui vous avez une bonne raison de parler.</p>
+                            <div class="frame-guides" aria-hidden="true"></div>
+                        </div>
+                        <figcaption><strong>B3</strong><span><b>La version française</b><small>Le verbe donne une direction. La raison de parler garde le côté humain.</small></span></figcaption>
+                    </figure>
+                </div>
+            </section>
+
+            <section class="series" aria-labelledby="recit">
+                <div class="series-header"><div><h2 id="recit">C. De la salle à la conversation</h2><p>Une scène, une sélection, une question.</p></div></div>
+                <div class="frames">
+                    <figure>
+                        <div class="frame tone-stage photo-frame" lang="en">
+                            <div class="photo-crop">
+                                <img src="images/beta-labs-reunion.png" alt="Quatre collègues autour d’une table, dans un salon aux vitres cannelées et au mobilier en bois.">
+                                <span class="corner-mark" aria-hidden="true"></span>
+                            </div>
+                            <p class="frame-headline">Come with a<br>better question.</p>
+                            <div class="frame-guides" aria-hidden="true"></div>
+                        </div>
+                        <figcaption><strong>C1</strong><span><b>La scène</b><small>La photo fait sentir la pièce. Le titre situe le bénéfice dans l’échange.</small></span></figcaption>
+                    </figure>
+                    <figure>
+                        <div class="frame tone-paper data-frame" lang="en">
+                            <span class="frame-kicker">Sample event</span>
+                            <dl class="frame-metrics">
+                                <div><dt>People in the room</dt><dd>120</dd></div>
+                                <div><dt>People to meet</dt><dd>8</dd></div>
+                            </dl>
+                            <div class="tile-map map-data" data-motif="data" aria-hidden="true"></div>
+                            <p class="map-legend"><i aria-hidden="true"></i> Shortlisted</p>
+                            <div class="frame-guides" aria-hidden="true"></div>
+                        </div>
+                        <figcaption><strong>C2</strong><span><b>La sélection</b><small>Un carré par personne. Les huit priorités changent de taille et de couleur.</small></span></figcaption>
+                    </figure>
+                    <figure>
+                        <div class="frame tone-map question-frame" lang="en">
+                            <div class="question-header"><span>Opening question</span><span>Sample profile</span></div>
+                            <p class="frame-headline">“How did you get product and sales to build the same playbook?”</p>
+                            <div class="question-person"><span class="corner-mark" aria-hidden="true"></span><span><b>Sam Rivera</b><br><small>Revenue operations lead</small></span></div>
+                            <div class="frame-guides" aria-hidden="true"></div>
+                        </div>
+                        <figcaption><strong>C3</strong><span><b>La première question</b><small>Un exemple concret qui donne du poids à « better question ».</small></span></figcaption>
+                    </figure>
+                </div>
+            </section>
+            <section class="series" aria-labelledby="limites">
+                <div class="series-header"><div><h2 id="limites">D. Jusqu’où pousser le système</h2><p>Une grille agrandie, un détail photographique, un essai en serif.</p></div></div>
+                <div class="frames">
+                    <figure>
+                        <div class="frame tone-map poster-frame" lang="en">
+                            <div class="tile-map map-room map-bleed" data-motif="poster" aria-hidden="true"></div>
+                            <p class="frame-headline">The list<br>is a start.</p>
+                            <div class="frame-guides" aria-hidden="true"></div>
+                        </div>
+                        <figcaption><strong>D1</strong><span><b>La grille à fond perdu</b><small>L’échelle donne de la force au motif. Le titre seul laisse la suite en suspens.</small></span></figcaption>
+                    </figure>
+                    <figure>
+                        <div class="frame tone-stage detail-frame" lang="en">
+                            <img src="images/beta-labs-reflets.png" alt="Un carton plié sur une table en noyer, derrière une vitre cannelée.">
+                            <p class="frame-headline">Walk in<br>ready.</p>
+                            <span class="corner-mark" aria-hidden="true"></span>
+                            <div class="frame-guides" aria-hidden="true"></div>
+                        </div>
+                        <figcaption><strong>D2</strong><span><b>Du carton au repère</b><small>Le carton fait sentir l’époque. Le repère désigne un objet réel dans la scène.</small></span></figcaption>
+                    </figure>
+                    <figure>
+                        <div class="frame tone-paper serif-frame" lang="en">
+                            <p class="frame-headline">Before<br><em>hello.</em></p>
+                            <div class="serif-inset"><span class="corner-mark" aria-hidden="true"></span><p>Find a good reason to talk.</p></div>
+                            <div class="frame-guides" aria-hidden="true"></div>
+                        </div>
+                        <figcaption><strong>D3</strong><span><b>La serif au premier plan</b><small>Plus intime. Le ton convient à une invitation, avec le bénéfice en sans dessous.</small></span></figcaption>
+                    </figure>
+                </div>
+            </section>
+        </div>
+
+        <section id="regles" class="rules" aria-labelledby="rules-title">
+            <h2 id="rules-title">Règles de composition</h2>
+            <div class="rules-grid">
+                <article>
+                    <h3>Un fond, un contraste, un signal</h3>
+                    <p>Dans l’ancien bandeau, le cobalt, le bourgogne et l’ivoire formaient trois blocs presque égaux. L’œil lisait trois cartes avant de comprendre le parcours. Sur une surface d’information, l’ivoire domine, le noyer porte le texte et le bourgogne désigne la sélection. Les aplats cobalt et noyer prennent le relais sur les formats courts.</p>
+                    <table>
+                        <thead><tr><th scope="col">Fond</th><th scope="col">Texte</th><th scope="col">Signal</th><th scope="col">Contraste du signal</th></tr></thead>
+                        <tbody>
+                            <tr><th scope="row">Ivoire</th><td>Noyer</td><td>Bourgogne</td><td>10,26:1</td></tr>
+                            <tr><th scope="row">Noyer</th><td>Ivoire</td><td>Jaune</td><td>9,78:1</td></tr>
+                            <tr><th scope="row">Cobalt</th><td>Ivoire</td><td>Jaune</td><td>6,33:1</td></tr>
+                        </tbody>
+                    </table>
+                    <p>Dans une image de campagne, les vêtements et le décor peuvent montrer les cinq tons. Le texte et le graphique suivent la gamme du fond. Le jaune sur ivoire (1,42:1) et le bourgogne sur cobalt (1,14:1) sont trop proches en luminosité pour porter de l’information.</p>
+                </article>
+                <article>
+                    <h3>Une grille qui résiste au texte</h3>
+                    <p>Sur le format de référence 960 × 720, prendre 12 colonnes, une marge de 48 px et une gouttière de 16 px. Sur l’affiche, le titre peut prendre huit colonnes. Sur une carte de données, tester quatre colonnes pour le texte, sept pour le champ et une pour le dégagement.</p>
+                    <dl class="type-spec">
+                        <div><dt>Affiche</dt><dd>PP Neue Montreal Bold · 144 / 135 px · −2,6 %</dd></div>
+                        <div><dt>Titre rédaction</dt><dd>Bold · 96 / 90 px · −2,6 %</dd></div>
+                        <div><dt>Sous-texte</dt><dd>Regular · 30 / 36 px · 30 à 38 caractères par ligne</dd></div>
+                        <div><dt>Légende</dt><dd>Medium · 24 / 28 px · casse phrase</dd></div>
+                    </dl>
+                    <p>Régler les césures après avoir testé le texte dans la grille. Sur un visuel de campagne, un court accent en Bodoni Moda peut prendre le relais. La fiche et les chiffres restent en Neue Montreal, avec chiffres tabulaires.</p>
+                </article>
+                <article>
+                    <h3>Des carrés qui veulent dire quelque chose</h3>
+                    <p>La référence Grafana montre jusqu’où on peut pousser un langage de carrés sur plusieurs formats. Ici le motif suit le comportement de Beta Labs. Sur une affiche, les carrés se raréfient vers le point d’intérêt. Sur une carte, chaque carré représente une personne. L’angle ouvert cadre une scène ou signale une étape précise.</p>
+                    <p>Travailler sur un module nominal de 8 px. Les carrés du champ de données font 8 px et ceux de la sélection 16 px sur le format de référence. Un tracé peut relier deux positions quand il y a un parcours à montrer. Le rôle du graphique doit rester lisible quand on enlève la couleur.</p>
+                </article>
+                <article>
+                    <h3>Le choix de rédaction</h3>
+                    <p><b>Campagne.</b> <span lang="en">Know the room.</span> Son double sens fonctionne. Associer la ligne à une photo ou une démonstration pour préciser le produit. <span lang="en">Come with a better question.</span> fait mieux sentir le côté humain en deuxième temps.</p>
+                    <p><b>Produit.</b> <span lang="en">Who should you meet?</span> et « Sachez qui rencontrer. » nomment la décision. <span lang="en">A list of names. Now what?</span> est la piste la plus vive, à condition que le public ait déjà un problème avec sa liste.</p>
+                    <p><b>Piste écartée.</b> <span lang="en">Meet smarter.</span> Son verbe et son comparatif pourraient signer presque n’importe quel outil de réseautage. On perd la salle, le choix et le début de la conversation.</p>
+                </article>
+                <article>
+                    <h3>Le contraste d’époque</h3>
+                    <p>Chez Contra Labs, le portrait classique et l’ordinateur partagent la même image. Pour Beta Labs, le carton, le verre et le noyer donnent l’époque. Un repère net, à l’échelle de l’objet, donne la lecture contemporaine. D2 pousse ce rapprochement.</p>
+                    <p>En D3, la serif donne le ton d’une invitation. La sans reprend le bénéfice dans le bandeau. Sur la fiche produit, les chiffres, le nom et les libellés restent en Neue Montreal. <a href="https://contralabs.com/">Contra Labs</a></p>
+                </article>
+                <article>
+                    <h3>Comment trancher entre deux frames</h3>
+                    <p>À brief et format égaux, demander ce qu’on lit en premier, ce qu’on comprend et à quoi sert le graphique. Regarder ensuite la composition à sa taille réelle pour vérifier les césures et les légendes.</p>
+                    <p>A2 signe la campagne, C2 montre la preuve et B1 porte la promesse produit. Pour le prototype, une formulation déclarative et courte prolonge B1. « Know who to meet. » <a href="https://contralabs.com/frontierdesign/rubric">Grille de critique</a></p>
+                </article>
+            </div>
+        </section>
+        <section id="recherche" class="research" aria-labelledby="research-title">
+            <header class="research-header">
+                <h2 id="research-title">Ce qu’on retient de Contra Labs</h2>
+                <p>Une lecture de leur bibliothèque, de leur méthode et de leurs critiques. Chaque piste mène à une décision observable dans Beta Labs.</p>
+            </header>
+            <dl class="research-notes">
+                <div>
+                    <dt>Bibliothèque et hiérarchie</dt>
+                    <dd>Dans la bibliothèque, chaque ligne associe une image, un titre, une description et les métadonnées du jeu de données. Les séparateurs donnent le rythme. La photo donne le sujet, puis les faits se lisent dans un ordre stable. <a href="https://contralabs.com/research#datasets">Dataset Library</a></dd>
+                    <dd><b>Application.</b> Même ordre dans le dossier Beta Labs, du scénario à la carte, puis du contact à la question. Les filets délimitent les fonctions. Le cobalt a la surface de la carte et l’ivoire celle de la lecture.</dd>
+                </div>
+                <div>
+                    <dt>Le même brief des deux côtés</dt>
+                    <dd>Frontier Design fait travailler plusieurs approches sur le même brief. Les designers comparent des paires à l’aveugle et décrivent les raisons de leur préférence. La critique rend distincts les problèmes de structure, de finition et d’usage. <a href="https://contralabs.com/frontierdesign/methodology">Méthodologie</a> · <a href="https://contralabs.com/frontierdesign/rubric">Rubric</a></dd>
+                    <dd><b>Application.</b> L’avant/après garde l’événement, le public et le contact de départ. Il compare l’emplacement de l’interaction et le lien entre les commandes et leur résultat. Les compositions A et B isolent la gamme de couleur et la rédaction.</dd>
+                </div>
+                <div>
+                    <dt>Lire les petites choses</dt>
+                    <dd>Sur les pages annotées, les designers ont relevé des écarts d’alignement, du chevauchement et des textes secondaires trop pâles ou petits, y compris sur des pages dont ils appréciaient l’atmosphère. <a href="https://contralabs.com/research/opus-5-landing-page-annotations">Analyse de pages annotées</a> · <a href="https://contralabs.com/research/chatgpt-images-2-typography-weakness">Analyse typographique</a></dd>
+                    <dd><b>Application.</b> Les libellés du dossier utilisent du texte plein sur un fond uni. Les boutons ont une cible de 44 px ou plus. Le nom du contact, la raison et la question ont chacun un niveau distinct. Les légendes de la planche ont été agrandies.</dd>
+                </div>
+                <div>
+                    <dt>Justesse et goût</dt>
+                    <dd>Les critères vérifiables, comme la fidélité au texte demandé, font généralement davantage consensus que l’harmonie des couleurs ou l’impression d’ensemble. Un même visuel peut réussir sur une dimension et faiblir sur une autre. <a href="https://contralabs.com/research/human-creativity-benchmark-dataset">Human Creativity Benchmark</a> · <a href="https://contralabs.com/research/design-crit">Design Crit</a></dd>
+                    <dd><b>Application.</b> Le comptage, les états du filtre et la lisibilité se vérifient. Le jaune tricot, les reflets et le rythme sec de « Don’t be like Jack. » sont des décisions de direction artistique assumées. La revue locale ne mesure pas la préférence d’un panel.</dd>
+                </div>
+                <div>
+                    <dt>Du visuel à la pièce finie</dt>
+                    <dd>Le jeu de données public sur les publicités part d’un brief, d’un logo et d’éléments de marque, puis observe la création livrée. Leur étude de création publicitaire relève aussi les cas où une belle image trahit le sujet ou les matières. <a href="https://contralabs.com/research/ad-creative-design-dataset">Ad Creative Design</a> · <a href="https://contralabs.com/research/hcb-six-models-made-ads-each-broke-differently">Revue des campagnes</a></dd>
+                    <dd><b>Application.</b> Chez Jack, le repère cadre la pile de cartes, là où se joue la blague. La typographie est composée en HTML, sur des aplats. Le même repère sert ailleurs à désigner un point précis dans l’image ou la carte. <a href="beta-labs-dont-be-like-jack.html">Voir la campagne</a></dd>
+                </div>
+                <div>
+                    <dt>Trois moments de travail</dt>
+                    <dd>Les entrevues de Contra distinguent l’idéation, la mise en forme d’une direction retenue et sa finition. Les critères se resserrent quand on passe à l’exécution. <a href="https://contralabs.com/research/three-phases-of-the-creative-process">Les trois phases</a></dd>
+                    <dd><b>Application.</b> Les douze frames explorent les registres. Le prototype éprouve une direction en contexte. La finition passe par des essais au clavier, des captures à largeur constante et la vérification des coupures sur téléphone.</dd>
+                </div>
+            </dl>
+        </section>
+    </main>
+    <footer class="shell foot">
+        <div><a href="../../beta-labs-brand.html">Voir le prototype Beta Labs</a><a href="#regles">Règles de composition</a><a href="beta-labs-recherche-web.html">Recherche HorizonX et Neue Montreal</a></div>
+        <div><a href="https://neuemontreal.com/">Neue Montreal</a><a href="https://www.ibm.com/design/language/2x-grid/">IBM 2x Grid</a><a href="https://ramp.com/">Ramp</a><a href="https://contralabs.com/">Contra Labs</a></div>
+    </footer>
+</body>
+</html>

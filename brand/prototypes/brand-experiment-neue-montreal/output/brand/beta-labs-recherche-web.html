@@ -1,0 +1,161 @@
+<!doctype html>
+<html lang="fr-CA">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="description" content="Dix références HorizonX, une lecture du spécimen Neue Montreal et une application Web pour Beta Labs.">
+    <title>Beta Labs — Recherche web HorizonX et Neue Montreal</title>
+    <link rel="stylesheet" href="beta-labs-tokens.css">
+    <link rel="stylesheet" href="beta-labs-systeme.css">
+    <style>
+        .hero-research { padding-block: 64px 48px; }
+        .hero-research h1 { max-width: 12ch; font: 700 clamp(46px, 8vw, 114px)/.91 var(--sans); letter-spacing: -.045em; }
+        .hero-research p { max-width: 58ch; margin-top: 24px; font-size: clamp(17px, 2vw, 24px); line-height: 1.26; }
+        .chapter { padding-block: 48px; border-top: 1px solid var(--line); }
+        .chapter h2 { font: 700 clamp(30px, 4.3vw, 60px)/1 var(--sans); letter-spacing: var(--room-display-tracking); }
+        .chapter h3 { font: 500 clamp(20px, 2vw, 27px)/1.14 var(--sans); }
+        .chapter > p, .chapter article p { max-width: 69ch; margin-top: 12px; }
+        .chapter-header { display: flex; justify-content: space-between; align-items: end; flex-wrap: wrap; gap: 12px 24px; margin-bottom: 20px; }
+        .chapter-header a { display: inline-flex; align-items: center; min-height: 44px; color: var(--room-priority); font-weight: 500; }
+        .prototype-image { display: block; width: 100%; height: auto; border: 1px solid var(--line); }
+        .prototype figcaption { display: block; max-width: 85ch; color: var(--secondary); }
+        .intro-grid { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 24px; margin-top: 24px; }
+        .intro-grid article { padding-top: 16px; border-top: 1px solid var(--line); }
+        .reference-list { margin-top: 24px; }
+        .reference-list > div { display: grid; grid-template-columns: minmax(0, .72fr) minmax(0, 1fr) minmax(0, 1.25fr); gap: 16px; padding-block: 16px; border-top: 1px solid var(--line); }
+        .reference-list dt { font: 500 21px/1.2 var(--sans); }
+        .reference-list dt small { display: block; margin-top: 4px; color: var(--secondary); font: 400 13px/1.35 var(--sans); }
+        .reference-list a { color: var(--room-priority); }
+        .section-flow { margin: 24px 0 0; padding: 0 0 0 1.4em; }
+        .section-flow li { padding: 12px 0 12px 8px; border-top: 1px solid var(--line); }
+        .section-flow li::marker { color: var(--room-priority); font-variant-numeric: tabular-nums; }
+        .section-flow li p { max-width: 80ch; margin-top: 4px; }
+        .type-sample { display: grid; grid-template-columns: repeat(12, minmax(0, 1fr)); gap: 16px; padding: 24px; margin-top: 24px; color: var(--room-paper); background: var(--room-stage); }
+        .type-sample > p:first-child { grid-column: 1 / span 8; color: var(--room-light); font: 700 clamp(34px, 6.3vw, 98px)/.9 var(--sans); letter-spacing: -.035em; }
+        .type-sample > p:last-child { grid-column: 9 / -1; align-self: end; max-width: 29ch; font: 400 16px/1.43 var(--sans); }
+        .chapter a { overflow-wrap: anywhere; }
+        @media (max-width: 760px) {
+            .hero-research { padding-block: 40px 32px; }
+            .chapter { padding-block: 32px; }
+            .reference-list > div, .intro-grid { grid-template-columns: 1fr; gap: 8px; }
+            .intro-grid article + article { margin-top: 12px; }
+            .type-sample { grid-template-columns: 1fr; }
+            .type-sample > p:first-child, .type-sample > p:last-child { grid-column: 1; }
+        }
+    </style>
+</head>
+<body>
+    <a class="skip" href="#contenu">Aller au contenu</a>
+    <header class="shell topbar">
+        <a href="beta-labs-systeme.html" aria-label="Beta Labs, système de design"><img src="images/beta-labs-logo-neue-montreal.png" width="1374" height="209" alt="Beta Labs"></a>
+        <nav aria-label="Dans cette étude"><a href="#selection">Templates</a><a href="#specimen">Typographie</a><a href="#integration">Intégration</a></nav>
+    </header>
+    <main class="shell" id="contenu">
+        <header class="hero-research">
+            <h1>Composer le site comme une affiche.</h1>
+            <p>HorizonX fournit des structures à examiner. Neue Montreal donne le rythme. La shortlist Beta Labs fait la preuve, avec ses propres données de démonstration et ses propres images.</p>
+        </header>
+        <section class="chapter" id="application" aria-labelledby="application-title">
+            <div class="chapter-header">
+                <h2 id="application-title">L’affiche et la démo</h2>
+                <a href="../../beta-labs-brand.html">Ouvrir la landing complète</a>
+            </div>
+            <figure class="prototype">
+                <a href="../../beta-labs-brand.html" aria-label="Ouvrir la landing Beta Labs interactive"><img class="prototype-image" src="beta-labs-apercu-editorial.png" alt="Premier essai Beta Labs, titre monumental sur aplat jaune et photo de conversation, puis dossier interactif sur fond ivoire et cobalt." width="1440" height="1120"></a>
+                <figcaption>Premier essai de couverture, avec le titre sur huit colonnes et la photo sur quatre. Ce principe structure maintenant la landing complète, avec des chapitres pour la shortlist, la méthode et la campagne.</figcaption>
+            </figure>
+            <div class="intro-grid">
+                <article><h3>La base produit</h3><p><b>TALLY</b> pour la discipline des données et la façon de donner une place au graphique dans la page.</p></article>
+                <article><h3>La composition</h3><p><b>Cinderline</b> pour le contraste entre la grande typographie, la photo dirigée et la lecture courte.</p></article>
+                <article><h3>La fabrication</h3><p><b>Brio</b> pour des blocs HTML autonomes dont on connaît le contenu, les limites et les états.</p></article>
+            </div>
+        </section>
+
+        <section class="chapter" id="selection" aria-labelledby="selection-title">
+            <h2 id="selection-title">Comparatif HorizonX</h2>
+            <p>La sélection part des fiches publiques et des visuels de présentation. J’ai jugé chaque référence sur la tâche à servir, la souplesse de la grille, la distance avec l’identité Beta Labs et le coût d’intégration dans le prototype HTML/CSS. La qualité du code livré et ses performances restent à vérifier sur les exports sous licence. <a href="https://horizonx.so/collections/editorial-design">Collection éditoriale</a> · <a href="https://horizonx.so/explore/category/design-systems">Bibliothèque de systèmes</a></p>
+            <dl class="reference-list">
+                <div>
+                    <dt><a href="https://horizonx.so/explore/tally">TALLY</a><small>Système · HTML/CSS/Markdown</small></dt>
+                    <dd>Des fondations, des composants documentés et une page de départ qui traite les graphiques comme des images de premier plan.</dd>
+                    <dd><b>Base produit.</b> Reprendre le lien entre chiffre, libellé et graphique. L’orange Ember et la typographie du kit cèdent la place au cobalt, au jaune et à Neue Montreal.</dd>
+                </div>
+                <div>
+                    <dt><a href="https://horizonx.so/explore/cinderline">Cinderline</a><small>Site portfolio · React/Vite</small></dt>
+                    <dd>Une grande échelle typographique, des images de projets dirigées et une navigation par ancres. HorizonX annonce une version responsive avec mouvement réduit.</dd>
+                    <dd><b>Référence de composition.</b> Donner un cadre différent à la campagne et à la preuve produit. Recomposer ce rapport en CSS dans le site actuel.</dd>
+                </div>
+                <div>
+                    <dt><a href="https://horizonx.so/explore/brio-website-kit">Brio</a><small>Kit multipage · HTML/CSS/JS</small></dt>
+                    <dd>25 blocs et neuf pages. Chaque bloc a son CSS et une fiche qui décrit sa structure et les limites de sa rédaction.</dd>
+                    <dd><b>Référence de fabrication.</b> Réutiliser cette logique de modules pour la couverture, la shortlist et la campagne. L’esthétique pop de Brio appartient à sa marque de boisson.</dd>
+                </div>
+                <div>
+                    <dt><a href="https://horizonx.so/explore/rootline-hero">Rootline</a><small>Ouverture SaaS · React/Framer Motion</small></dt>
+                    <dd>Un tableau de bord émerge d’une scène de paysage. Le relief et le masque qui réagit au pointeur sont liés au produit de cartographie.</dd>
+                    <dd><b>Référence de mise en scène.</b> Le lieu et l’interface peuvent raconter la même chose. Chez Beta Labs, c’est un salon et une conversation. Leur lien fonctionne avec une photo fixe et un accès direct à la démo.</dd>
+                </div>
+                <div>
+                    <dt><a href="https://horizonx.so/explore/quill">QUILL</a><small>Système · HTML/CSS/Markdown</small></dt>
+                    <dd>Un produit montré dans son contexte d’usage, avec une fenêtre d’édition et des notes de marge. Les filets et le papier structurent la densité.</dd>
+                    <dd><b>Référence pour une fiche contact.</b> Donner leur place au nom, à la raison de rencontrer la personne et à la question, sur une seule surface.</dd>
+                </div>
+                <div>
+                    <dt><a href="https://horizonx.so/explore/nexusflow-dashboard">NexusFlow</a><small>Tableau de bord · Figma</small></dt>
+                    <dd>Un écran CRM de bureau avec un panneau de contact, un historique, un calendrier et un entonnoir.</dd>
+                    <dd><b>Référence pour l’espace connecté.</b> Le panneau de contact est pertinent, surtout quand un visiteur a déjà choisi un profil. La densité du CRM convient à un usage récurrent.</dd>
+                </div>
+                <div>
+                    <dt><a href="https://horizonx.so/explore/almanac">ALMANAC</a><small>Système · HTML/CSS/Markdown</small></dt>
+                    <dd>Un système d’analytique avec grands titres serif et graphiques sur des cartes flottantes.</dd>
+                    <dd><b>Référence pour les pages d’analyse.</b> Retenir le soin apporté aux explications de métriques. Réserver la serif aux moments éditoriaux courts, comme le <i>Labs</i> du logo.</dd>
+                </div>
+                <div>
+                    <dt><a href="https://horizonx.so/explore/axiom">AXIOM</a><small>Système · HTML/CSS/Markdown</small></dt>
+                    <dd>Conçu pour des cohortes, des fiches de projets et un parcours de candidature, avec des contrôles très arrondis.</dd>
+                    <dd><b>Référence ponctuelle.</b> Utile si Beta Labs présente un programme ou un événement partenaire. Les capsules et l’organisation par cohortes ont peu de rapport avec la shortlist.</dd>
+                </div>
+                <div>
+                    <dt><a href="https://horizonx.so/explore/margin">MARGIN</a><small>Système · HTML/CSS/Markdown</small></dt>
+                    <dd>Un système pour les outils de documentation, avec un vocabulaire de papier et de notes.</dd>
+                    <dd><b>Référence pour le centre d’aide.</b> Les surfaces lisibles et les rôles photo sont transposables à des guides. L’imagerie de bureau n’ajoute rien à la scène de salon.</dd>
+                </div>
+                <div>
+                    <dt><a href="https://horizonx.so/explore/stillform">Stillform</a><small>Site · React/Vite/WebGL</small></dt>
+                    <dd>Belle mise en matière et séquence photographique. La fiche précise que la scène 3D tierce doit être remplacée ou licenciée avant usage commercial.</dd>
+                    <dd><b>Référence d’ambiance.</b> Étudier le passage d’un détail à un lieu. Le défilement dirigé et la scène 3D coûtent plus à intégrer que le bénéfice recherché ici.</dd>
+                </div>
+            </dl>
+        </section>
+
+        <section class="chapter" id="specimen" aria-labelledby="specimen-title">
+            <h2 id="specimen-title">Ce qui fait Neue Montreal</h2>
+            <p>Le site de Pangram Pangram et Demande Spéciale fait du spécimen un guide de voyage. Il passe d’une couverture rouge à une vue aérienne de Montréal, puis à des chapitres sombres et à des objets imprimés. La famille tient ensemble ces scènes. Les poids et les usages varient selon le rôle du texte. <a href="https://neuemontreal.com/">Official Travel Guide</a> · <a href="https://demandespeciale.ca/">Demande Spéciale</a></p>
+            <div class="type-sample">
+                <p lang="en">Know the<br>room.</p>
+                <p>Chaque carré représente une personne. Les carrés jaunes indiquent les contacts retenus pour le rôle choisi.</p>
+            </div>
+            <ol class="section-flow">
+                <li><b>Une phrase prend la place d’une affiche.</b><p>Au premier écran du spécimen, les mots se lisent par leur silhouette et leur rapport aux bords. Dans l’essai Beta Labs, « Know who to meet » reste sur deux lignes, séparé des contrôles. L’aplat jaune fonctionne comme une couverture. Le noyer y sert d’encre.</p></li>
+                <li><b>La photo situe la phrase.</b><p>La vue aérienne rend Montréal tangible. Notre image rend la rencontre tangible. Le portrait vertical encadre la couverture à droite. Sur téléphone, le titre passe d’abord et la photo est recadrée autour de l’échange.</p></li>
+                <li><b>La densité change par chapitre.</b><p>Une couverture claire, une preuve cobalt et ivoire, une méthode sur papier, puis la campagne noyer. Les filets et les alignements font le lien entre les chapitres. Les boutons et les légendes restent à une taille de lecture.</p></li>
+                <li><b>La famille sert deux emplois.</b><p>Le fondeur distingue une coupe Display et une coupe Text adaptée aux petits corps. Pour Beta Labs, viser Bold au format affiche et Regular ou Medium en texte, avec des chiffres tabulaires dans la démo. Le prototype utilise les coupes installées et Geist en repli. L’intégration publique de Neue Montreal Text dépend des fichiers et de la licence web prévus pour le projet. <a href="https://pangrampangram.com/products/neue-montreal">Fiche typographique</a> · <a href="https://pangrampangram.com/pages/faq">FAQ de la fonderie</a></p></li>
+            </ol>
+        </section>
+
+        <section class="chapter" id="integration" aria-labelledby="integration-title">
+            <h2 id="integration-title">Comment reprendre un bon template</h2>
+            <p>Le meilleur point de départ correspond à un bloc identifiable et à une tâche claire. Chez Beta Labs, l’ouverture pose la promesse, la shortlist la démontre et la campagne donne une personnalité au parcours.</p>
+            <ol class="section-flow">
+                <li><b>Décrire le bloc avant de choisir sa forme.</b><p>Écrire le titre, l’action, les données et la version mobile. Pour la shortlist, entrer avec 120 personnes fictives et sortir avec un rôle, un contact et une question. Pour la couverture, entrer avec une phrase et une photo, sortir vers la démo.</p></li>
+                <li><b>Lire le format de livraison.</b><p>Partir d’un bloc HTML/CSS pour une page statique. Convertir une maquette Figma en HTML avec une section bien délimitée. Mesurer le coût d’un template React ou WebGL si son comportement est la raison de l’adopter. Avant d’importer des fichiers HorizonX, vérifier la licence de l’abonnement et les crédits des éléments tiers. <a href="https://horizonx.so/docs">Formats, intégration et licence HorizonX</a></p></li>
+                <li><b>Brancher les valeurs Beta Labs.</b><p>Les rayons, les 12 colonnes et le repère carré se décident une fois. Pour chaque image, préciser le sujet et le cadrage mobile. Les surfaces, les couleurs d’action, les espacements et la famille viennent du <a href="beta-labs-tokens.css">fichier de tokens</a>.</p></li>
+                <li><b>Adapter un bloc et vérifier tous ses états.</b><p>Ouvrir la version existante et la variante à la même largeur. Sur grand écran, vérifier le titre, la hiérarchie du graphique et le passage vers la démo. Sur téléphone, vérifier le recadrage, l’ordre titre–action–photo–preuve et l’enroulement des trois boutons. Au clavier, vérifier le focus et les résultats annoncés.</p></li>
+                <li><b>Documenter les limites et réutiliser le composant.</b><p>La couverture du test passe de 8/4 colonnes à une pile. La shortlist partage le HTML et le JavaScript du prototype existant. Un futur bloc de preuve suit les mêmes rôles de couleur, les mêmes espacements et le même ordre de lecture.</p></li>
+            </ol>
+            <p>Cette étude repose sur les fiches et aperçus publics. La landing est une composition originale en HTML/CSS avec les actifs Beta Labs. <a href="../../beta-labs-brand.html">Landing Beta Labs</a></p>
+        </section>
+    </main>
+    <footer class="shell foot"><a href="beta-labs-systeme.html">Système de design Beta Labs</a><div><a href="https://horizonx.so/explore">HorizonX</a><a href="https://neuemontreal.com/">Neue Montreal</a></div></footer>
+</body>
+</html>

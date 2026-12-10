@@ -1,0 +1,105 @@
+@font-face {
+    font-family: 'PP Neue Montreal Local';
+    src: local('PP Neue Montreal Regular'), local('PPNeueMontreal-Regular');
+    font-weight: 400;
+    font-display: swap;
+}
+
+@font-face {
+    font-family: 'PP Neue Montreal Local';
+    src: local('PP Neue Montreal Medium'), local('PPNeueMontreal-Medium');
+    font-weight: 500;
+    font-display: swap;
+}
+
+@font-face {
+    font-family: 'PP Neue Montreal Local';
+    src: local('PP Neue Montreal Bold'), local('PPNeueMontreal-Bold');
+    font-weight: 700;
+    font-display: swap;
+}
+
+@font-face {
+    font-family: 'Bodoni Moda';
+    src: url('./fonts/BodoniModa.ttf') format('truetype');
+    font-weight: 400;
+    font-display: swap;
+}
+
+@font-face {
+    font-family: 'Geist';
+    src: url('./fonts/Geist.ttf') format('truetype');
+    font-weight: 100 900;
+    font-display: swap;
+}
+
+:root {
+    --paper: #f6f1e8;
+    --sheet: #fffcf6;
+    --raised: #e9e0d3;
+    --ink: #261d1a;
+    --secondary: #594b44;
+    --muted: #6a5c54;
+    --line: #d5c8b9;
+    --wine: #681d37;
+    --wine-hover: #4a1528;
+    --dot: #c4b8a9;
+    --glass-wash: #dce7e8;
+    --product-surface: #f0f4f4;
+    --product-line: #c4d0d0;
+    --product-ink: #202827;
+    --petrol: #28454a;
+    --brass: #aa7744;
+    --campaign-ink: #302018;
+    --campaign-yellow: #f1c85b;
+    --campaign-blue: #243b8c;
+
+    --room-paper: var(--paper);
+    --room-stage: var(--campaign-ink);
+    --room-map: var(--campaign-blue);
+    --room-priority: var(--wine);
+    --room-light: var(--campaign-yellow);
+    --room-grid-lines: color-mix(in srgb, currentColor 22%, transparent);
+    --room-field-marker: color-mix(in srgb, currentColor 43%, transparent);
+    --room-display-leading: .94;
+    --room-display-tracking: -.026em;
+
+    --sans: 'PP Neue Montreal Local', Geist, 'Segoe UI', system-ui, sans-serif;
+    --serif: 'Bodoni Moda', Georgia, serif;
+    --type-section: clamp(32px, 4vw, 52px);
+    --type-title: 24px;
+    --type-product-title: clamp(40px, 5.5vw, 80px);
+    --type-lede: 18px;
+    --type-body: 16px;
+    --type-control: 14px;
+    --type-data: 13px;
+
+    --space-1: 4px;
+    --space-2: 8px;
+    --space-3: 12px;
+    --space-4: 16px;
+    --space-5: 20px;
+    --space-6: 24px;
+    --space-8: 32px;
+    --space-10: 40px;
+    --space-12: 48px;
+    --space-16: 64px;
+    --space-20: 80px;
+    --grid-columns: 12;
+    --grid-gutter: var(--space-4);
+    --radius-control: 8px;
+    --radius-product-control: 4px;
+    --radius-product-card: 8px;
+    --radius-card: 12px;
+    --radius-scene: 16px;
+    --stroke: 1px;
+    --focus-stroke: 2px;
+    --mark-corner: 12px;
+    --mark-grid-unit: 12px;
+    --mark-dot: 4px;
+    --mark-dot-active: 6px;
+    --symbol-unit: 8px;
+    --symbol-size: calc(6 * var(--symbol-unit));
+    --ease: cubic-bezier(.2, .7, .2, 1);
+    --feedback: 160ms;
+}
